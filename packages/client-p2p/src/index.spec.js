@@ -4,7 +4,7 @@ const isUndefined = require('@polkadot/util/is/undefined');
 
 const module = require('./');
 
-describe('p2p', () => {
+describe('client-p2p', () => {
   it('exports a defined object', () => {
     expect(
       isUndefined(module)
