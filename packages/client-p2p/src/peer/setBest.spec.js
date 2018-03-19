@@ -2,23 +2,23 @@
 // This software may be modified and distributed under the terms
 // of the ISC license. See the LICENSE file for details.
 
-const setBest = require('./setBest');
+const createPeer = require('./index');
 
 describe('setBest', () => {
-  let self;
+  let peer;
 
   beforeEach(() => {
-    self = {};
+    peer = createPeer({
+      id: {
+        toB58String: () => '0x1234'
+      }
+    });
   });
 
   it('sets the number & hash', () => {
-    setBest(self, 'number', 'hash');
+    peer.setBest('number', 'hash');
 
-    expect(
-      self
-    ).toEqual({
-      bestHash: 'hash',
-      bestNumber: 'number'
-    });
+    expect(peer.getBestHash()).toEqual('hash');
+    expect(peer.getBestNumber()).toEqual('number');
   });
 });
