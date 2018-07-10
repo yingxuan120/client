@@ -27,7 +27,7 @@
   "bugs": {
     "url": "https://github.com/polkadot-js/client/issues"
   },
-  "homepage": "https://github.com/polkadot-js/client/tree/master/packages/client-db#readme",
+  "homepage": "https://github.com/polkadot-js/client/tree/master/packages/client-p2p-messages#readme",
   "scripts": {
     "build": "polkadot-dev-build-babel",
     "check": "eslint src && flow check",
